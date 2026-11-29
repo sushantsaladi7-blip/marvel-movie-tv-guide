@@ -6,9 +6,9 @@ A Java-based JavaFX application that organizes Marvel movies and TV shows into v
 
 Marvel has released numerous movies and TV shows across the MCU and other Marvel universes. For fans who stopped following the MCU after *Avengers: Endgame*, it can be difficult to understand which titles they should watch to catch up before the upcoming Avengers movies.
 
-Additionally, fans interested in exploring Marvel media beyond the MCU may find it difficult to navigate titles across different universes and timelines.
+Also, fans interested in exploring Marvel media beyond the MCU may find it difficult to navigate titles across different universes and timelines.
 
-This project addresses these challenges by organizing Marvel media into structured viewing lists, allowing users to explore different categories and track their viewing progress.
+This project addresses these challenges by organizing Marvel media into different structured viewing lists, allowing users to explore different categories and track their viewing progress.
 
 ## How It Works
 
@@ -25,6 +25,10 @@ Each title is displayed with its poster and title. Users can mark movies and TV 
 
 The application also integrates **The Movie Database (TMDB) API** to retrieve movie and TV show posters and additional media information.
 
+## Video Walkthrough
+
+[CS193 Project Video Walkthrough](https://youtu.be/xsIzM_tjm5I)
+
 ## System Architecture
 
 ![System Architecture](docs/diagram.png)
@@ -39,12 +43,16 @@ The application also integrates **The Movie Database (TMDB) API** to retrieve mo
 - Java Collections (`ArrayList`)
 - `Comparator`
 - Java HTTP Client
-- File I/O (`BufferedReader`, `PrintWriter`, etc.)
-- **External Library:** Gson
+- File I/O (`BufferedReader`, `PrintWriter`)
+- **External Library:** Gson(By Google)
 - **Build Tool:** Maven
 - **External API:** The Movie Database (TMDB) API
 - **Data Storage:** CSV files
 - **Development Tools:** Visual Studio Code, Git, GitHub
+
+### Note
+
+Initially, I planned to develop this project as a console-based application. However, I decided to switch to JavaFX to implement a graphical user interface. I made this change because a GUI provides a more interactive and user-friendly experience, making it easier to browse viewing categories, view movie and TV show posters, and track watched titles.
 
 ## Setup
 
@@ -92,11 +100,12 @@ mvn clean javafx:run
 3. Browse the corresponding Marvel movies and TV shows.
 4. View media posters and titles.
 5. Use the checkboxes to mark titles as **Watched** or **Not Watched**.
-6. Return to the home screen to explore another category.
+6. Check whether a title is important for Avengers: Secret Wars, as indicated in green beside the title in the first three viewing categories.
+7. Return to the home screen to explore another category.
 
 Watched status is automatically saved to the CSV file, allowing viewing progress to persist between application sessions.
 
-## Future Plans
+## Future Plans / Improvements
 
 Potential improvements for future versions include:
 
