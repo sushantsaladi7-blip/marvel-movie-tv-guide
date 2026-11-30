@@ -27,7 +27,7 @@ The application also integrates **The Movie Database (TMDB) API** to retrieve mo
 
 ## Video Walkthrough
 
-[CS193 Project Video Walkthrough](https://youtu.be/xsIzM_tjm5I)
+[CS193 Project Video Walkthrough](https://youtu.be/knKw-_YnH24)
 
 ## System Architecture
 
