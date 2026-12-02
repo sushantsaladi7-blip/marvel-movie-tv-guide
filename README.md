@@ -40,11 +40,11 @@ The application also integrates **The Movie Database (TMDB) API** to retrieve mo
 - **Programming Language:** Java
 - **GUI Framework:** JavaFX
 - **Java Libraries and APIs:**
-- Java Collections (`ArrayList`)
-- `Comparator`
-- Java HTTP Client
-- File I/O (`BufferedReader`, `PrintWriter`)
-- **External Library:** Gson(By Google)
+  - Java Collections (`ArrayList`)
+  - `Comparator`
+  - Java HTTP Client
+  - File I/O (`BufferedReader`, `PrintWriter`)
+- **External Library:** Gson (by Google)
 - **Build Tool:** Maven
 - **External API:** The Movie Database (TMDB) API
 - **Data Storage:** CSV files
@@ -58,10 +58,20 @@ Initially, I planned to develop this project as a console-based application. How
 
 ### Prerequisites
 
-- Java Development Kit (JDK)
+Make sure the following are installed:
+
+- Java Development Kit (JDK) 25 or newer
 - Apache Maven
 - Git
 - A TMDB API Read Access Token
+
+You can verify your installations using:
+
+```bash
+java -version
+mvn -version
+git --version
+```
 
 ### Installation
 
@@ -77,13 +87,23 @@ cd marvel-movie-tv-guide
 The application requires a TMDB API Read Access Token to retrieve media information.
 
 1. Create a TMDB account and obtain an API Read Access Token from your account settings.
-2. Set the token as an environment variable in your terminal:
+2. Set the token as an environment variable named `TMDB_TOKEN`.
+
+**macOS / Linux:**
 
 ```bash
 export TMDB_TOKEN='YOUR_TMDB_READ_ACCESS_TOKEN'
 ```
 
-3. Keep your token private. Never commit API keys or access tokens to the GitHub repository.
+**Windows PowerShell:**
+
+```powershell
+$env:TMDB_TOKEN="YOUR_TMDB_READ_ACCESS_TOKEN"
+```
+
+Replace the placeholder with your actual token.
+
+Keep your token private. Never commit API keys or access tokens to the GitHub repository.
 
 ### Running the Application
 
@@ -92,6 +112,8 @@ Run the following command from the project directory:
 ```bash
 mvn clean javafx:run
 ```
+
+Maven automatically downloads the required dependencies, compiles the project, and launches the JavaFX application.
 
 ## Usage
 
