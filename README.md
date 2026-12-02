@@ -1,3 +1,4 @@
+
 # Marvel Movie & TV Timeline Guide
 
 A Java-based JavaFX application that organizes Marvel movies and TV shows into viewing lists, helping users explore the Marvel Cinematic Universe (MCU) and other Marvel universes, including titles leading up to *Avengers: Doomsday* and *Avengers: Secret Wars*.
@@ -21,19 +22,19 @@ The application provides a graphical user interface with four main viewing categ
 
 Users can select a category from the home screen to view its corresponding list of media.
 
-Each title is displayed with its poster and title. Users can mark movies and TV shows as **Watched** or **Not Watched** using checkboxes. Their watched status is saved to the CSV file and persists after closing and reopening the application.
+Each title is displayed with its poster and title. Users can mark movies and TV shows as **Watched** or **Not Watched** using checkboxes. Their watched status is saved to a CSV file and persists after closing and reopening the application.
 
 The application also integrates **The Movie Database (TMDB) API** to retrieve movie and TV show posters and additional media information.
 
-## Video Walkthrough
-
-[CS193 Project Video Walkthrough](https://youtu.be/knKw-_YnH24)
-
-## System Architecture
+### System Architecture
 
 ![System Architecture](docs/diagram.png)
 
 **Eisenhower Matrix:** [View Project Prioritization Matrix](docs/eisenhower-matrix.pdf)
+
+## Demo
+
+[CS193 Project Video Walkthrough](https://youtu.be/knKw-_YnH24)
 
 ## Tech Stack
 
@@ -65,12 +66,22 @@ Make sure the following are installed:
 - Git
 - A TMDB API Read Access Token
 
-You can verify your installations using:
+Verify your installations:
 
 ```bash
 java -version
 mvn -version
 git --version
+```
+
+### Installing Maven
+
+If Maven is not installed, follow the [official Apache Maven installation guide](https://maven.apache.org/install.html).
+
+After installation, verify it using:
+
+```bash
+mvn -version
 ```
 
 ### Installation
@@ -107,13 +118,13 @@ Keep your token private. Never commit API keys or access tokens to the GitHub re
 
 ### Running the Application
 
-Run the following command from the project directory:
+From the project's root directory, run:
 
 ```bash
 mvn clean javafx:run
 ```
 
-Maven automatically downloads the required dependencies, compiles the project, and launches the JavaFX application.
+Maven downloads the required dependencies, compiles the project, and launches the JavaFX application.
 
 ## Usage
 
@@ -127,10 +138,33 @@ Maven automatically downloads the required dependencies, compiles the project, a
 
 Watched status is automatically saved to the CSV file, allowing viewing progress to persist between application sessions.
 
-## Future Plans / Improvements
+### Example Run
 
-Potential improvements for future versions include:
+1. Run the application using:
 
+   ```bash
+   mvn clean javafx:run
+   ```
+
+2. The application opens to the home screen, displaying the four viewing categories.
+3. Select **MCU Release Order** to browse MCU movies and TV shows.
+4. Select the checkbox beside a title to mark it as watched.
+5. Close and reopen the application. The selected watched status should still be saved.
+
+**Example interaction:**
+
+- **Input:** Select a viewing category and mark a movie as Watched.
+- **Output:** The selected title is marked as watched, and its status is saved to the CSV file.
+
+## Roadmap
+
+- [x] Create the JavaFX graphical user interface.
+- [x] Implement MCU Release Order.
+- [x] Implement MCU Chronological Order.
+- [x] Implement Non-MCU Release Order.
+- [x] Implement Road to Avengers: Secret Wars.
+- [x] Integrate the TMDB API for movie and TV show information and posters.
+- [x] Implement watched-status tracking using CSV file storage.
 - [ ] Add search functionality.
 - [ ] Add advanced filtering options.
 - [ ] Create individual movie and TV show detail pages.
